@@ -1,0 +1,74 @@
+@media screen and (max-width: 768px) {
+    .header__nav-list,
+    .footer__nav-list {
+        gap: 100px;
+    }
+    .card {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .collection__card-title_card {
+        text-align: center;
+    }
+    .collection__card-p {
+        text-align: center;
+    }
+    .collection__card-txt {
+        align-items: center;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .header {
+        height: 150px;
+    }
+    .header__nav,
+    .footer__nav {
+        flex-direction: column;
+    }
+    .header__nav-actions,
+    .footer__nav-actions {
+        padding-top: 20px;
+    }
+    .spirit {
+        display: flex;
+        width: auto;
+        height: auto;
+    }
+    .about__title {
+        padding: 50px;
+    }
+    .collection__card-title {
+        padding: 20px;
+    }
+    .bottom__card {
+        padding-top: 30px;
+    }
+    .header__nav-list {
+        position: relative;
+    }
+    .a1 {
+        position: absolute;
+        left: 102px;
+        top: 2px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .header__nav-list {
+        gap: 80px;
+    }
+    .footer__nav-list_item-link,
+    .header__nav-list_item-link {
+        font-size: 14px;
+    }
+    .footer__nav-list_item-link {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 320px) {
+    .header__nav-list,
+    .footer__nav-list {
+        gap: 50px;
+    }
+}
